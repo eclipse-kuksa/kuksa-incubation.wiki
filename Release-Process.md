@@ -44,7 +44,7 @@ For now run `release` workflow.
 
 Verify that things looks like this
 
-![image](https://github.com/eclipse-kuksa/kuksa-incubation/assets/30996601/158f5db7-81a5-42ab-819e-592f918261a8)
+![image](https://github.com/eclipse-kuksa/kuksa-incubation/assets/30996601/b9c6a37c-a124-4ed9-84e9-d5e9540c5014)
 
 
 # Contact project manager and ask for approval to publish the release
